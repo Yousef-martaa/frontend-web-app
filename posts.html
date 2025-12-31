@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Posts - Web App</title>
+  <link rel="stylesheet" href="posts.css" />
+  <script src="posts.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">My Web App</h1>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="posts.html" class="active">Posts</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="posts-section">
+      <h2>Posts</h2>
+      <div id="posts-container"></div>
+    </section>
+  </main>
+
+  <!-- User Profile Modal -->
+  <div id="userModal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal">&times;</span>
+      <div id="userDetails"></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 My Web App</p>
+  </footer>
+
+  
+</body>
+</html>
